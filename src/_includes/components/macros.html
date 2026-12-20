@@ -2,9 +2,10 @@
   Responsive, optimized <picture> following CodeStitch's sharp-images pattern:
   AVIF + WebP + JPEG sources at mobile / tablet / desktop widths, generated at build time.
   w/h are the CSS display size (used for the width/height attributes and to size the sources at ~2x).
+  mscale sizes the phone sources (default 1.5x w/h). Lower it when the picture shows smaller on phones than on desktop.
 #}
-{% macro pic(src, alt, w, h, cls="", loading="lazy", hidden=false) %}
-{%- set mw = (w * 1.5) | round -%}{%- set mh = (h * 1.5) | round -%}
+{% macro pic(src, alt, w, h, cls="", loading="lazy", hidden=false, mscale=1.5) %}
+{%- set mw = (w * mscale) | round -%}{%- set mh = (h * mscale) | round -%}
 {%- set dw = (w * 2.5) | round -%}{%- set dh = (h * 2.5) | round -%}
 <picture{% if cls %} class="{{ cls }}"{% endif %}>
     <source media="(max-width: 600px)" srcset="{% getUrl src | resize({ width: mw, height: mh }) | avif %}" type="image/avif">

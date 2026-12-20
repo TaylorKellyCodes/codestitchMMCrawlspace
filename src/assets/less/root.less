@@ -36,8 +36,8 @@
 		/* 60px - 100px top and bottom */
 		--sectionPadding: clamp(3.75rem, 7.82vw, 6.25rem) 1rem;
 
-		--headerFont: "Atkinson Hyperlegible Next", Arial, sans-serif;
-		--bodyFont: "Atkinson Hyperlegible Next", Arial, sans-serif;
+		--headerFont: "Atkinson Hyperlegible Next", "Atkinson Fallback", Arial, sans-serif;
+		--bodyFont: "Atkinson Hyperlegible Next", "Atkinson Fallback", Arial, sans-serif;
 	}
 
 	html,
@@ -313,6 +313,16 @@
 		font-weight: 200 800;
 		font-display: swap;
 		src: url("/assets/fonts/atkinson-hyperlegible-next-latin-variable.woff2") format("woff2");
+	}
+
+	/* Arial adjusted to Atkinson's width and vertical metrics, so text keeps its size and line breaks while the web font loads */
+	@font-face {
+		font-family: "Atkinson Fallback";
+		src: local("Arial");
+		size-adjust: 99.2%;
+		ascent-override: 98.8%;
+		descent-override: 32.3%;
+		line-gap-override: 0%;
 	}
 }
 
