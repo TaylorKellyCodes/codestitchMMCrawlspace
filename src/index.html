@@ -56,9 +56,9 @@ tags: "sitemap" # content/content.json will make sure that all pages in content/
             <img fetchpriority="high" loading="eager" decoding="async" src="{% getUrl "/assets/images/portfolio/clean-crawlspace3.webp" | resize({ width: 1400, height: 900 }) | jpeg %}" alt="" width="1400" height="900" aria-hidden="true">
         </picture>
 
-        <img class="cs-graphic cs-graphic-light" src="/assets/svgs/decor/dark-splatter.svg" alt="" height="161" width="1920" loading="lazy" decoding="async"  aria-hidden="true">
+        <img class="cs-graphic cs-graphic-light" src="/assets/svgs/decor/dark-splatter.svg" alt="" height="208" width="1920" loading="lazy" decoding="async"  aria-hidden="true">
         <!--This is a dark version. Download the image and change the fill color to match the color of the section background below it-->
-        <img class="cs-graphic cs-graphic-dark" src="/assets/svgs/decor/dark-mode-splatter2.svg" alt="" height="161" width="1920" loading="lazy" decoding="async"  aria-hidden="true">
+        <img class="cs-graphic cs-graphic-dark" src="/assets/svgs/decor/dark-mode-splatter2.svg" alt="" height="208" width="1920" loading="lazy" decoding="async"  aria-hidden="true">
     </section>
 
     {% include 'components/trust-strip.html' %}
@@ -184,11 +184,11 @@ tags: "sitemap" # content/content.json will make sure that all pages in content/
         <div class="cs-container">
             <div class="cs-image-group">
                 <!--Top left image-->
-                {{ pic("/assets/images/portfolio/crawl1.jpg", "Crawl space pier wrapped in white liner with foil-faced insulation on the walls", 217, 440, "cs-picture cs-picture1") }}
+                {{ pic("/assets/images/portfolio/crawl1.jpg", "Crawl space pier wrapped in white liner with foil-faced insulation on the walls", 217, 440, "cs-picture cs-picture1", "lazy", false, 1.1) }}
                 <!--Middle image-->
-                {{ pic("/assets/images/portfolio/crawl2.jpg", "Vapor barrier covering a crawl space floor and wrapping the support piers", 305, 600, "cs-picture cs-picture2") }}
+                {{ pic("/assets/images/portfolio/crawl2.jpg", "Vapor barrier covering a crawl space floor and wrapping the support piers", 305, 600, "cs-picture cs-picture2", "lazy", false, 1.1) }}
                 <!--Bottom right image-->
-                {{ pic("/assets/images/portfolio/vent.jpeg", "Foundation block vent sealed with foam and a clear panel", 216, 440, "cs-picture cs-picture3") }}
+                {{ pic("/assets/images/portfolio/vent.jpeg", "Foundation block vent sealed with foam and a clear panel", 216, 440, "cs-picture cs-picture3", "lazy", false, 1.1) }}
                 <!--Stripe background-->
                 <img class="cs-stripes" loading="lazy" decoding="async" src="/assets/svgs/decor/stripes.svg" alt="" width="509" height="535" aria-hidden="true">
             </div>

@@ -67,6 +67,15 @@
         <title>{{ title }}</title>
     </head>
     <body>
+        <!-- Apply the saved or system theme before the first paint, so the page does not switch from light to dark after it renders (dark.js still handles the toggle button). -->
+        <script>
+            try {
+                var t = localStorage.getItem("theme");
+                if (t === "dark" || (!t && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+                    document.body.classList.add("dark-mode");
+                }
+            } catch (e) {}
+        </script>
         <!--Screen reader skip main nav-->
         <a class="skip" aria-label="skip to main content" href="#main">Click To Skip To Main Content</a>
 

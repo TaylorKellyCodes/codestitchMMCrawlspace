@@ -27,7 +27,7 @@
     Permissions-Policy = "camera=(), microphone=(), geolocation=()"
     Strict-Transport-Security = "max-age=31536000; includeSubDomains; preload"
 
-# Caching: fonts are versioned in their filenames, images/svgs change rarely.
+# Caching: fonts are versioned in their filenames, images/svgs change rarely (30 days).
 # CSS and JS stay on Netlify's default revalidate since their filenames aren't hashed.
 [[headers]]
   for = "/assets/fonts/*"
@@ -37,12 +37,12 @@
 [[headers]]
   for = "/assets/images/*"
   [headers.values]
-    Cache-Control = "public, max-age=604800"
+    Cache-Control = "public, max-age=2592000"
 
 [[headers]]
   for = "/assets/svgs/*"
   [headers.values]
-    Cache-Control = "public, max-age=604800"
+    Cache-Control = "public, max-age=2592000"
 
 [[plugins]]
 package = "netlify-plugin-cache"
