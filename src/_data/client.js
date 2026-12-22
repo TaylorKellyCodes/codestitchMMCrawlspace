@@ -21,7 +21,7 @@ module.exports = {
     bbb: "https://www.bbb.org/us/nc/cary/profile/general-contractor/mm-crawl-space-renovations-0593-90370503",
     founder: "Miguel Martinez",
     foundingDate: "2021-10-06", // NC Secretary of State: M&M Crawl Space Renovation, LLC (SOSID 2282536)
-    reviewCount: 28, // Google Business Profile
+    reviewCount: 33, // Google Business Profile
     ratingValue: "5.0",
     // Cities with their own page live in _data/locations.js; these extra towns are mentioned in text and schema only.
     extraAreas: ["Carthage", "Vass", "Pinebluff", "Spring Lake", "Hope Mills", "Raeford", "Angier", "Holly Springs", "Garner", "Morrisville", "Carrboro", "Hillsborough", "Siler City", "Asheboro", "Wake Forest", "Clayton", "Smithfield", "Dunn", "Lumberton", "Greensboro", "Burlington"],
